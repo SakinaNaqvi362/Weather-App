@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="getWeather()">
+    <div class="box">
+        <input type="text" id="search" value="Karachi">
+        <button class="btn" onclick="getWeather()">Search</button>
+        <div>
+            <h1 id="temp">-- <sup>o</sup></h1>
+            <p style="text-align: center;font-size: 30px; color: white;">Celsius</p>
+            <p class="data">Wind Speed: <span id="ws">--</span></p>
+            <p class="data">Humidity: <span id="hmdt">--</span></p>
+        </div>
+
+        <div style="display: flex; justify-content: center;">
+            <img width="200px" src="weather.png" alt="Weather Icon">
+        </div>
+    </div>
+
+    <!-- Load JS at the end -->
+    <script src="javas.js"></script>
+</body>
+</html>

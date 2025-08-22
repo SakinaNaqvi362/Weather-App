@@ -1,0 +1,55 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+body {
+  height: 100vh;
+  width: 100%;
+  background: url('nature.gif') no-repeat center center;
+  background-size: cover;  /* full image visible */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.box{
+  height: 500px;
+  width: 400px;
+  background-color: rgba(0, 0, 0, 0.5);
+  box-shadow: 5px 5px 5px white;
+  padding: 10px;
+}
+#search{
+  width: 100%;
+  height: 30px;
+  padding: 2px;
+  text-align: center;
+  border: none;
+  border-radius: 5px;
+  font-size: 17px;
+  background-color: powderblue;
+}
+.btn{
+  width: 60px;
+  height: 30px;
+  background-color: powderblue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  margin-top: 5px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#temp{
+  font-size: 120px;
+  text-align: center;
+  color: white;
+}
+.data{
+  font-size: 35px;
+  text-align: center;
+  color: rgb(248, 248, 163);
+}
+
